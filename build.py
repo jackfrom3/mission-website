@@ -56,7 +56,7 @@ ATHLETES = [
     ("Bear Goodman", "Westmont", "Soccer"),
     ("Gizela Zermeno", "Westmont", "Soccer"),
     ("Parker Hellekson", "SBCC", "Baseball"),
-    ("Beckett McManigal", "Whitman College", "Tennis"),
+    ("Beckett McManigal", "Whitman", "Tennis"),
     ("Emmett Mack", "USC", "Track & Field"),  # bottom per Jack 11/9
 ]
 
