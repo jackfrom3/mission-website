@@ -56,6 +56,7 @@ ATHLETES = [
     ("Bear Goodman", "Westmont", "Soccer"),
     ("Gizela Zermeno", "Westmont", "Soccer"),
     ("Parker Hellekson", "SBCC", "Baseball"),
+    ("Beckett McManigal", "Whitman College", "Tennis"),
     ("Emmett Mack", "USC", "Track & Field"),  # bottom per Jack 11/9
 ]
 
@@ -72,6 +73,7 @@ ATHLETE_PHOTOS = {
     "Kelham Wolf": "img/alum-kelham-wolf.jpg",
     "Gizela Zermeno": "img/alum-gizela-zermeno.jpg",
     "Paddy Blinderman": "img/alum-paddy-blinderman.jpg",
+    "Beckett McManigal": "img/alum-beckett-mcmanigal.jpg",
     "Emmett Mack": "img/alum-emmett-mack.jpg",
 }
 
